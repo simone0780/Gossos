@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razas de Perros - Enciclopedia Canina</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">DogBreeds</span>
+            </div>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Buscar raza..." autocomplete="off">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </div>
+            <div class="nav-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="small">Pequeñas</button>
+                <button class="filter-btn" data-filter="medium">Medianas</button>
+                <button class="filter-btn" data-filter="large">Grandes</button>
+            </div>
+        </nav>
+        <div class="hero">
+            <h1>Enciclopedia de <span class="gradient-text">Razas de Perros</span></h1>
+            <p>Descubre las características y cuidados de cada raza canina</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="breedCount">0</span>
+                    <span class="stat-label">Razas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Disponible</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Gratuito</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="breeds-grid" id="breedsGrid">
+            </div>
+            <div class="no-results" id="noResults">
+                <span class="no-results-icon">🔍</span>
+                <h3>No se encontraron razas</h3>
+                <p>Intenta con otro término de búsqueda</p>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <div class="modal-tags" id="modalTags"></div>
+                    <div class="modal-section">
+                        <h3><span class="section-icon">📋</span> Descripción</h3>
+                        <p id="modalDescription"></p>
+                    </div>
+                    <div class="modal-section">
+                        <h3><span class="section-icon">💝</span> Cuidados Específicos</h3>
+                        <ul id="modalCare"></ul>
+                    </div>
+                    <div class="modal-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Tamaño</span>
+                            <span class="detail-value" id="modalSize"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Esperanza de vida</span>
+                            <span class="detail-value" id="modalLifespan"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Temperamento</span>
+                            <span class="detail-value" id="modalTemperament"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Origen</span>
+                            <span class="detail-value" id="modalOrigin"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">DogBreeds</span>
+            </div>
+            <p>Enciclopedia de razas caninas. Información actualizada para amantes de los perros.</p>
+            <p class="copyright">&copy; 2026 DogBreeds. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
